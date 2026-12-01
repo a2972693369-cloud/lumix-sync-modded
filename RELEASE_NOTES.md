@@ -1,4 +1,4 @@
-# LUMIX Sync 改版 21.0.0
+# LUMIX Sync 改版 1.0.0
 
 基于官方 **Panasonic LUMIX Sync v2.0.15**（`com.panasonic.jp.lumixsync`）的修改版。
 官方包名、名称、版本号全部保持不变，仅注入扩展层代码（使用 AI 辅助完成）。
@@ -26,7 +26,7 @@
 
 ## 安装
 
-1. 下载 `lumix-sync-modded-21.0.0.apk`
+1. 下载 `lumix-sync-modded-1.0.0.apk`
 2. 与官方签名不同，需先卸载官方 LUMIX Sync（会清掉登录状态）
 3. 安装后，首页底部出现 4 个磁贴：USB-C 直连相机 / 采集卡监看 / S5 解锁 / 功能总览
 
@@ -40,7 +40,7 @@
 ## 校验
 
 ```
-文件   lumix-sync-modded-21.0.0.apk
+文件   lumix-sync-modded-1.0.0.apk
 大小   46.9 MB
 SHA-256 见仓库 0-校验清单.txt
 签名   自签名（CN=Lumix Monitor, O=Qiran, C=CN）

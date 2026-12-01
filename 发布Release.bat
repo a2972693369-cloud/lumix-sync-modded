@@ -16,9 +16,9 @@ set /p REPO=仓库名（默认 lumix-sync-modded）:
 if "%REPO%"=="" set REPO=lumix-sync-modded
 set /p TOKEN=粘贴 Token（github_pat_ 开头，输入时不回显）:
 
-set TAG=v21.0.0
-set NAME=LUMIX Sync 改版 21.0.0
-set APK=lumix-sync-modded-21.0.0.apk
+set TAG=v1.0.0
+set NAME=LUMIX Sync 改版 1.0.0
+set APK=lumix-sync-modded-1.0.0.apk
 
 echo.
 echo [1/2] 创建 Release %TAG% ……

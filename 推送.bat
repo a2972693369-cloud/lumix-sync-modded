@@ -43,7 +43,7 @@ if errorlevel 1 goto :fail
 echo.
 echo 推送完成！
 echo 下一步：仓库页 -^> Releases -^> Draft a new release
-echo   Tag: v21.0.0    附件: lumix-sync-modded-21.0.0.apk
+echo   Tag: v1.0.0    附件: lumix-sync-modded-1.0.0.apk
 echo.
 pause
 exit /b 0

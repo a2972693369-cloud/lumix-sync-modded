@@ -2,7 +2,7 @@
 
 ## 本项目是什么
 
-本软件（`lumix-sync-modded-21.0.0.apk`）**不是独立应用**，而是
+本软件（`lumix-sync-modded-1.0.0.apk`）**不是独立应用**，而是
 **在 Panasonic 官方 Android 应用「LUMIX Sync」（`com.panasonic.jp.lumixsync`，v2.0.15）的基础上做的修改版**。
 
 - 官方 App 的名称、图标、包名、版本号（`versionCode 20015999` / `versionName 2.0.15`）、

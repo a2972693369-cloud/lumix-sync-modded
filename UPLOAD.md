@@ -22,10 +22,10 @@ git config --global user.email "你的邮箱"
 
 ### 4. 本地初始化并推送
 ```powershell
-cd C:\Users\Qiran\Desktop\LUMIX-Sync-Modded-21.0.0
+cd C:\Users\Qiran\Desktop\LUMIX-Sync-Modded-1.0.0
 git init
 git add .
-git commit -m "LUMIX Sync 改版 21.0.0：USB-C 监看 / 采集卡 / S5 服务模式"
+git commit -m "LUMIX Sync 改版 1.0.0：USB-C 监看 / 采集卡 / S5 服务模式"
 git branch -M main
 git remote add origin https://github.com/<你的用户名>/lumix-sync-modded.git
 git push -u origin main
@@ -35,8 +35,8 @@ git push -u origin main
 
 ### 5. 把 APK 发到 Releases（不要放进仓库）
 - 仓库页 → Releases → Draft a new release
-- Tag: `v21.0.0`，Title: `LUMIX Sync 改版 21.0.0`
-- 附件拖入 `lumix-sync-modded-21.0.0.apk`
+- Tag: `v1.0.0`，Title: `LUMIX Sync 改版 1.0.0`
+- 附件拖入 `lumix-sync-modded-1.0.0.apk`
 - Publish release
 
 > `.gitignore` 已经排除了 `*.apk`、`*.jks`、`official-decoded/`、`refs/`，
