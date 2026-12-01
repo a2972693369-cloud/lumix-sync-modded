@@ -1,4 +1,8 @@
-# LUMIX Sync 扩展版（LUMIX Sync Extended）
+# LUMIX Sync 改版（LUMIX Sync Modded）
+
+> **为什么叫这个名字**：GitHub 上已经有名为 `lumix-monitor` 的项目，为避免重名，
+> 本项目取名为 **LUMIX Sync 改版（lumix-sync-modded）**：
+> 名字直说它是「在 LUMIX Sync 上做的改版」，也不与既有项目混淆。
 
 在**松下官方 LUMIX Sync（Android）基础上**注入的一个扩展层：保留官方全部功能，另加三块官方没有的能力。
 
@@ -41,7 +45,7 @@
 
 ## 安装
 
-1. 从 Releases 下载 `lumix-monitor-<version>-lumixsync-ext.apk`
+1. 从 Releases 下载 `lumix-sync-modded-<version>.apk`
 2. 覆盖安装（与官方签名不同，需先卸载官方版；**这会清掉官方 App 的登录状态**）
 3. 打开后底部会出现 4 个磁贴：`USB-C 直连相机`、`采集卡监看`、`S5 解锁`、`功能总览`
 
@@ -105,6 +109,43 @@ inject_dex3.py             # 把 injectapp 的 classes.dex 作为 classes3.dex �
 ```
 
 服务模式（04DA:2370）RAM 读写：`0x9B` 读半字 / `0x9C` 写半字（16 字节帧，校验和 = sum[1..13]）。
+
+---
+
+
+---
+
+## 致谢与来源声明 / Credits & Attribution
+
+这个项目**不是从零开始的原创研究**，它站在很多人的工作之上：
+
+| 借鉴内容 | 来源 |
+|---|---|
+| 服务模式（`04DA:2370`）RAM 读写协议、13 个固件指纹、19 半字解锁表 | [rileydeacon/s5-unlocker](https://github.com/rileydeacon/s5-unlocker)（MIT） |
+| S5 固件逆向成果（地址表、分区解密、签名机制）与解锁档案 | [yis2014/Lumix_S5](https://github.com/yis2014/Lumix_S5)（MIT） |
+| 6K/5.9K 四档置顶、LUT 全格调、提示音替换思路与 DMA 静音尾参数 | [Lucas-Qh-Lai/lumix-s5-all-in-one](https://github.com/Lucas-Qh-Lai/lumix-s5-all-in-one) |
+| USB-PTP 监看经验（opcode 表、公平锁、`0x66` 复位、1024x576 上限） | [velkilllmer/lumix-USB-tether-monitor-android](https://github.com/velkilllmer/lumix-USB-tether-monitor-android) |
+| 声音表结构与暂存区布局（`0x86E35100` / `0x8F000000`） | 社区工具 LumixTool 0.4.3（Electron + Python） |
+| UVC 采集卡库 | [UVCAndroid](https://github.com/shiyinghan/UVCAndroid)（herohan, Apache-2.0） |
+| 画面处理思路参考（FSR / 波形 / 矢量） | Noir Lite（`me.dt2dev.uvcpreview.free`）逆向分析 |
+
+**代码整合、注入方案、界面实现与逐步调试，由 AI 助手（DeepSeek Harness）与项目作者协作完成。**
+
+---
+
+## 免责声明 / Disclaimer
+
+> **本项目与 Panasonic（松下）无任何关联，未获其授权、认可或赞助。**
+
+- 本软件是在官方 **LUMIX Sync（`com.panasonic.jp.lumixsync`, v2.0.15）** 基础上做的修改版，
+  官方 App 的版权、商标与全部资源**归 Panasonic 所有**。
+- 本项目**只包含自己编写的代码**，不包含任何松下源码、固件或受版权保护的资源；
+  官方 APK 需使用者自行准备。
+- **若权利人认为本项目侵犯其权益，请联系删除** —— 收到通知后会立即下线相关内容。
+- 本项目仅供**在自己合法拥有的设备上**做个人学习与研究，**禁止任何商业用途**。
+- 使用本项目的任何后果（设备异常、数据丢失、保修失效等）**由使用者自行承担，与项目作者无关**。
+- 相机服务模式的写入**只改 RAM、不写 flash**，拔电池即恢复原厂；但仍存在写错地址导致死机的可能。
+
 
 ---
 
