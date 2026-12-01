@@ -129,7 +129,7 @@ inject_dex3.py             # 把 injectapp 的 classes.dex 作为 classes3.dex �
 | UVC 采集卡库 | [UVCAndroid](https://github.com/shiyinghan/UVCAndroid)（herohan, Apache-2.0） |
 | 画面处理思路参考（FSR / 波形 / 矢量） | Noir Lite（`me.dt2dev.uvcpreview.free`）逆向分析 |
 
-**代码整合、注入方案、界面实现与逐步调试，由 AI 助手（DeepSeek Harness）与项目作者协作完成。**
+**本项目的代码整合、注入方案与界面实现，使用 AI 辅助完成。**
 
 ---
 
@@ -139,7 +139,7 @@ inject_dex3.py             # 把 injectapp 的 classes.dex 作为 classes3.dex �
 
 - 本软件是在官方 **LUMIX Sync（`com.panasonic.jp.lumixsync`, v2.0.15）** 基础上做的修改版，
   官方 App 的版权、商标与全部资源**归 Panasonic 所有**。
-- 本项目**只包含自己编写的代码**，不包含任何松下源码、固件或受版权保护的资源；
+- 本项目仅包含扩展层代码（使用 AI 辅助完成），不包含任何松下源码、固件或受版权保护的资源；
   官方 APK 需使用者自行准备。
 - **若权利人认为本项目侵犯其权益，请联系删除** —— 收到通知后会立即下线相关内容。
 - 本项目仅供**在自己合法拥有的设备上**做个人学习与研究，**禁止任何商业用途**。
