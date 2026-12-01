@@ -1,0 +1,25 @@
+# 构建产物
+*.apk
+*.apk.1
+*.aab
+*.dex
+*.jar
+build/
+.gradle/
+gradle-home/
+
+# 密钥与签名（绝不入库）
+*.jks
+*.keystore
+*.p12
+signing.properties
+
+# 官方 APK 与反编译产物（版权归松下，不入库）
+official-decoded/
+official*.apk
+refs/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log

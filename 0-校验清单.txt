@@ -1,0 +1,22 @@
+﻿LUMIX Sync 改版（LUMIX Sync Modded）21.0.0
+==========================================
+APK        : lumix-sync-modded-21.0.0.apk
+大小        : 46.9 MB
+SHA-256    : 9C821E918E08EB67A0951E2929CD0EFA02950D8DAC30D0CA1F524EEDD3D8C937
+
+基于         : Panasonic LUMIX Sync v2.0.15（com.panasonic.jp.lumixsync, versionCode 20015999）
+注入内容     : classes3.dex（约 2.5 MB，本项目自己的代码）
+签名         : 自签名（CN=Lumix Monitor, O=Qiran, C=CN）
+说明         : 官方包名 / 名称 / 版本号均未改动；详见 NOTICE.md
+命名由来     : GitHub 已有 lumix-monitor 项目，故本项目取名「LUMIX Sync 改版 / lumix-sync-modded」
+
+目录
+  lumix-sync-modded-21.0.0.apk           安装包
+  README.md / NOTICE.md / LICENSE         说明与许可
+  PROTOCOL.md                             协议文档（PTP + 服务模式 + 声音表）
+  BUILD.md                                构建与打包流程（含坑位）
+  LIMITATIONS.md                          已知限制（诚实清单）
+  CHANGELOG.md                            版本变更时间线
+  src/                                    全部源码（Java + Kotlin + 类说明）
+  inject_dex3*.py                         dex 注入与对齐脚本
+  docs/                                   调研资料（GitHub 生态 / LumixTool / Noir Lite / s5-unlocker）
